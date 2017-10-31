@@ -12,7 +12,7 @@ the enum <b>Fieldtype</b> is used to define if the Field is constructed using a 
 
 <b>options</b> is used, once filled, to create a comboBox for the variable. This is, in terms of hierarchy, above the <b>fieldtype</b> enum. As soon as you fill something into options, the field for the corresponding variable turns into a ComboBox.
 
- * **Author:** Ricardo S., RS
+ * **Author:** Ricardo Daniel Monteiro Simoes
 
 ## `public enum Fieldtype`
 
