@@ -16,7 +16,7 @@ Please make sure you know the possibilities that @Transfergrid enables, before l
 
 This class uses the JavaFX GridPane and due to the way it is built, you only need one class to generate a Grid. If the object changes to another object you want to show the Variables of, you can just call turnObjectIntoGrid() again. Due to the nature of JavaFX it will automaticly update the Grid on your GUI.
 
- * **Author:** Ricardo S., RS
+ * **Author:** Ricardo Daniel Monteiro Simoes
 
 ## `private GridPane grid = new GridPane()`
 
