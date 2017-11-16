@@ -20,7 +20,7 @@ public class ExampleObject extends ExampleParentObject {
 
 Into this...:
 
-[[https://www.github.com/FancyJavaStuff/TransferGrid/pictures/GeneratedGrid_v1_5_0.png]]
+![TransferGridExample](https://www.github.com/FancyJavaStuff/TransferGrid/pictures/GeneratedGrid_v1_5_0.png)
 
 ...without endless amounts of GUI coding and in a generic way that works for all your Objects? I might have the right thing for you!
 
