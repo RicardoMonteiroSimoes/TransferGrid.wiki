@@ -19,4 +19,4 @@ We get the following result:
 [[https://github.com/FancyJavaStuff/TransferGrid/blob/master/pictures/GeneratedGrid_v1_5_1_ABOVE.png]]
 
 
-#### [<- Previous Page: What is TransferGrid](https://github.com/FancyJavaStuff/TransferGrid/wiki/What-is-TransferGrid%3F) |[Next Page: A better look at our Example ->](https://github.com/FancyJavaStuff/TransferGrid/wiki/A-better-look-at-our-Example)
+#### [<- Previous Page: What is TransferGrid](https://github.com/FancyJavaStuff/TransferGrid/wiki/What-is-TransferGrid%3F) | [Next Page: A better look at our Example ->](https://github.com/FancyJavaStuff/TransferGrid/wiki/A-better-look-at-our-Example)
