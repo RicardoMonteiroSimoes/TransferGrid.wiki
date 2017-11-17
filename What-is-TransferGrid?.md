@@ -28,4 +28,4 @@ Presenting a library that turns, without much additional work, any object into a
 
 This library can handle it all (or atleast all use cases I had until now...). Now, after this shortish write down, lets continue on to the next page.
 
-### [Next Page: Example of TransferGrid in Action ->](https://github.com/FancyJavaStuff/TransferGrid/wiki/Example-of-TransferGrid-in-Action)
+#### [<- Previous Page: Home](https://github.com/FancyJavaStuff/TransferGrid/wiki) | [Next Page: Example of TransferGrid in Action ->](https://github.com/FancyJavaStuff/TransferGrid/wiki/Example-of-TransferGrid-in-Action)
