@@ -4,17 +4,15 @@ This wiki consists of some Pages that shall help you implementing and understand
 
 Here are all the pages in the supposedly correct order:
 
-* [What is TransferGrid?](link)  
+* [What is TransferGrid?](https://github.com/FancyJavaStuff/TransferGrid/wiki/What-is-TransferGrid%3F)  
   A quick write up about TransferGrid and what it is supposed to be.  
 
-* [Example of TransferGrid in Action](link)  
+* [Example of TransferGrid in Action](https://github.com/FancyJavaStuff/TransferGrid/wiki/Example-of-TransferGrid-in-Action)  
   A small example that contains every possible usage for TransferGrid I could think of.  
 
-* [A better look at our Example](link)  
+* [A better look at our Example](https://github.com/FancyJavaStuff/TransferGrid/wiki/A-better-look-at-our-Example)  
   A quick description of our Example and the used settings.  
-
-* [Setting up a Class with TransferGrid](link)  
-  How to set up your own class with TransferGrid!  
+ 
 
 Ofcourse you can visit those pages as you like! If you have any Questions, create an Issue with the prefix [Question]
 
