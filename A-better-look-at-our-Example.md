@@ -197,7 +197,7 @@ This will redo the grid with the same Object.
 
 
 
-#### [<- Previous Page: Example of TransferGrid in Action](https://github.com/FancyJavaStuff/TransferGrid/wiki/Example-of-TransferGrid-in-Action) | [Next Page: A better look at our Example ->](https://github.com/FancyJavaStuff/TransferGrid/wiki/A-better-look-at-our-Example)
+#### [<- Previous Page: Example of TransferGrid in Action](https://github.com/FancyJavaStuff/TransferGrid/wiki/Example-of-TransferGrid-in-Action) |
 
 
 
