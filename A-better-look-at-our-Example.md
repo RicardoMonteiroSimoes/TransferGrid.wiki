@@ -125,16 +125,81 @@ public class ExampleDataObject {
 
 As we can see, we had to use `@TransferGrid` on the declaration itself, aswell as in the Object. This way you can still determine which value the user can edit and which he cannot.
 
-The end result is the following:
+The end result is the following:  
 [[https://github.com/FancyJavaStuff/TransferGrid/blob/master/pictures/GeneratedGrid_v_1_5_2_wiki_5.png]]
 
 As we can see, TransferGrid creates a separator before the Object. This makes it easier to destingiush. It also gives a single Label to name it, which comes from the class containing the object itself. After all internal variables of `ExampleDataObject` have been transformed, TransferGrid inserts another separator.
 
 
+***
+
+
+The TransferGrid goes on trough the `ExampleObject`and turns:  
+```
+@TransferGrid(editable = false)
+private String uneditableForYou = "blocked";
+```
+
+Into an uneditable value:
+[[https://github.com/FancyJavaStuff/TransferGrid/blob/master/pictures/GeneratedGrid_v_1_5_2_wiki_6.png]]
+
+Below the uneditable value we have another variable that is not defined in [ExampleObject](). This variable belongs to the class `ExampleObject` inherits, [ExampleParentObject](https://github.com/FancyJavaStuff/TransferGrid/blob/master/src/main/java/Example/ExampleParentObject.java). All defined variables in a superclass will be included, as long as they have the right annotation.
+
+
+***
+
+
+Apart from all functions we have seen, TransferGrid contains 2 more functions. Let's take another look at [Main](https://github.com/FancyJavaStuff/TransferGrid/blob/master/src/main/java/Example/ExampleMain.java). 
+```
+ReflectorGrid reflectorGrid = new ReflectorGrid();
+reflectorGrid.setFieldNamingStrategy(DefaultFieldNamingStrategy.SPLIT_TO_CAPITALIZED_WORDS);
+reflectorGrid.setLabelDisplayOrder(LabelDisplayOrder.SIDE_BY_SIDE);
+```
+
+As you can see, we defined a new ReflectorGrid(). Afterwards, we set different options:
+
+**DefaultFieldNamingStrategy**
+This gives us the choice of how the variable names will turn out in the TransferGrid. 
+With the option **SPLIT_TO_CAPITALIZED_WORDS**, `choiceForYou`turns into `Choice For You`.
+With the option **VERBATIM**, the name stays as it is.
+
+**LabelDisplayOrder**
+This determines how the Grid is generated. Instead of trying to explain it with word, I'll let images speak for themself.
+Above everything was with the option **SIDE_BY_SIDE**, and below we have the same generated grid with the option **ABOVE_FIELD**:  
+[[https://github.com/FancyJavaStuff/TransferGrid/blob/master/pictures/GeneratedGrid_v1_5_2_wiki_6.png]]
+
+
+
+***
+
+The class `ReflectorGrid` has some very different options for customizing the Grid. 
+Firstly, to generate a grid, you use this function:  
+```
+GridPane gridPane = reflectorGrid.transfromIntoGrid(exampleObject);
+```
+
+As you can see it returns a gridPane you can then adapt to your GUI. If you are not happy with the width of the input fields, you can use the following function to give define a NodeWidthLimit:   
+
+```
+setNodeWidthLimit(double limit)
+```
+If, for any reason, you change the NodeWidthLimit after generating the Grid, you can use the following function to redo the grid:  
+```
+redoGrid();
+```
+
+If you want to change the object for the grid, you just need to call:   
+```
+transfromIntoGrid(Object object);
+```
+This will redo the grid with the same Object.
 
 
 
 
 #### [<- Previous Page: Example of TransferGrid in Action](https://github.com/FancyJavaStuff/TransferGrid/wiki/Example-of-TransferGrid-in-Action) | [Next Page: A better look at our Example ->](https://github.com/FancyJavaStuff/TransferGrid/wiki/A-better-look-at-our-Example)
+
+
+
 
 
