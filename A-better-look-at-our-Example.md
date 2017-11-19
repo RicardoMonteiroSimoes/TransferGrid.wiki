@@ -1,5 +1,3 @@
-# A better look at our Example
-
 Lets dive deep into our [Example](https://github.com/FancyJavaStuff/TransferGrid/tree/master/src/main/java/Example). We're going to take a look at the Object, its variable aswell as how they are defined.
 We will start with our Object, or well, its declaration in [Main](https://github.com/FancyJavaStuff/TransferGrid/blob/master/src/main/java/Example/ExampleMain.java).  The declaration is very basic:
 
@@ -87,9 +85,56 @@ This is due to TransferGrid recognizing that the variable is an ENUM. Due to thi
 
 
 
+***
+
+
+Now we come to the interesting part. 
+If you have custom Objects, that you want to be able to display & edit, TransferGrid can handle it(v.1.5+)! Lets take a look at what we have:
+
+Here we declared the object:  
+```
+@TransferGrid
+private ExampleDataObject data;
+```
+
+Here, we give it values:  
+```
+public ExampleObject() {
+    super("ExampleName");
+    data = new ExampleDataObject(8090, "127.0.0.1", "hello\n");
+}
+```
+
+And this is the [ExampleDataObject](https://github.com/FancyJavaStuff/TransferGrid/blob/master/src/main/java/Example/ExampleDataObject.java) itself:
+```
+public class ExampleDataObject {
+
+    @TransferGrid
+    private int port = 1010;
+    @TransferGrid
+    private String ip = "192.168.0.1";
+    @TransferGrid
+    private String message = "Hello";
+
+    public ExampleDataObject(int port, String ip, String message) {
+        this.port = port;
+        this.ip = ip;
+        this.message = message;
+    }
+```
+
+As we can see, we had to use `@TransferGrid` on the declaration itself, aswell as in the Object. This way you can still determine which value the user can edit and which he cannot.
+
+The end result is the following:
+[[https://github.com/FancyJavaStuff/TransferGrid/blob/master/pictures/GeneratedGrid_v_1_5_2_wiki_5.png]]
+
+As we can see, TransferGrid creates a separator before the Object. This makes it easier to destingiush. It also gives a single Label to name it, which comes from the class containing the object itself. After all internal variables of `ExampleDataObject` have been transformed, TransferGrid inserts another separator.
+
 
 
 
 
 
 #### [<- Previous Page: Example of TransferGrid in Action](https://github.com/FancyJavaStuff/TransferGrid/wiki/Example-of-TransferGrid-in-Action) | [Next Page: A better look at our Example ->](https://github.com/FancyJavaStuff/TransferGrid/wiki/A-better-look-at-our-Example)
+
+
